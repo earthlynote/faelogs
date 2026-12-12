@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261212-071519-62bu",
+      "title": "Asharom",
+      "commanders": [
+        "Asharom"
+      ],
+      "guild": {
+        "id": "FEE46056-0C69-ED11-8466-122223FBD123",
+        "name": "Bâd Wôrd",
+        "tag": "bW"
+      },
+      "dateStart": "2026-12-12T04:15:19.000Z",
+      "dateEnd": "2026-12-12T05:16:55.438Z",
+      "dateLabel": "12/12/2026, 07:15:19 - 12/12/2026, 08:16:55",
+      "url": "https://earthlynote.github.io/faelogs/?report=20261212-071519-62bu",
+      "publishedBy": "earthlynote",
+      "summary": {
+        "borderlandsPct": 0.84,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 16,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 13,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 13,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261212-071519-mpqa",
       "title": "Asharom",
       "commanders": [
